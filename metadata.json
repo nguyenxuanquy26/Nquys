@@ -1,0 +1,6 @@
+{
+  "name": "Lá Chắn AI",
+  "description": "Ứng dụng AI kiểm tra tin nhắn, đường link, số điện thoại đáng ngờ, tự động nhận diện dấu hiệu lừa đảo và chặn số nguy hiểm.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
